@@ -1,0 +1,7 @@
+@import url('/tailwind.css');
+
+html, body, #__next {
+  height: 100%;
+}
+
+/* Add any global custom styles below */
